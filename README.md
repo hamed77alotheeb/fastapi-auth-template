@@ -41,3 +41,9 @@
 
 ### 4. إبطال الجلسة والقائمة السوداء بعد الخروج (401 Unauthorized)
 ![Token Blacklist](screenshots/logout.png)
+
+## المطور (Developer)
+
+- **تطوير وتنفيذ:** حميد العذيب (Hamed Al-Otheeb)
+- **التخصص:** مهندس برمجيات Backend (Python / FastAPI)
+- **حساب GitHub:** [hamed77alotheeb](https://github.com/hamed77alotheeb)
